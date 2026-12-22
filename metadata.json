@@ -1,0 +1,6 @@
+{
+  "name": "DSASS 1335",
+  "description": "Official school profile, academic showcase, and contact directory for DSASS 1335 with direct Facebook integration and inquiry tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
